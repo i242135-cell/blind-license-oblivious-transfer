@@ -4,7 +4,6 @@ Repository: https://github.com/i242135-cell/blind-license-oblivious-transfer
 
 Live application: https://kashan.pythonanywhere.com/
 
-Health: https://kashan.pythonanywhere.com/health
 
 Verified on 23 November 2026: HTTPS page/assets/health, both API choice flows with correct local decryption, replay rejection (409), and invalid-point rejection (400). See `deployment_verification.json`.
 
